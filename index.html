@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mode: Light and Dark</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        button {
+            padding: 12px 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mode: Light and Dark</h1>
+    <button id="themeBtn">Switch to Dark Mode</button>
+    
+    <script>
+         let isDark = false;
+const themeBtn = document.getElementById("themeBtn"); 
+
+        themeBtn.addEventListener("click", () => {
+        document.body.style.backgroundColor = isDark ? "white" : "#222"; 
+        document.body.style.color = isDark ? "black" : "white"; 
+  themeBtn.textContent = isDark ? "Switch to Dark Mode" : "Switch to Light Mode";
+            isDark = !isDark; 
+        });
+    </script>
+</body>
+</html>
+
